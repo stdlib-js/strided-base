@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-13)
+## Unreleased (2026-12-25)
 
 <section class="features">
 
@@ -51,6 +51,7 @@ A total of 6 issues were closed in this release:
 
 <details>
 
+-   [`f0c6b89`](https://github.com/stdlib-js/stdlib/commit/f0c6b894b24645e2af5f2ae706dbd3edcd465336) - **docs:** improve doctests for complex number typed arrays in `strided/base/reinterpret-complex128` [(#17291)](https://github.com/stdlib-js/stdlib/pull/17291) _(by naman goyal)_
 -   [`b594a74`](https://github.com/stdlib-js/stdlib/commit/b594a749b76d0b4fd62eea92f6f33689ea24eb5c) - **feat:** add float16 support to `strided/base/*` [(#15909)](https://github.com/stdlib-js/stdlib/pull/15909) _(by Gururaj Gurram)_
 -   [`c8205bc`](https://github.com/stdlib-js/stdlib/commit/c8205bc78fb9892d61896820b432f3717736ef7f) - **feat:** add float16 dtype support to `strided/base/strided2object` [(#15908)](https://github.com/stdlib-js/stdlib/pull/15908) _(by Gururaj Gurram)_
 -   [`4b4c89c`](https://github.com/stdlib-js/stdlib/commit/4b4c89cf08460e2d935dbb12c71011207d02b404) - **docs:** update namespace table of contents [(#14737)](https://github.com/stdlib-js/stdlib/pull/14737) _(by stdlib-bot)_
@@ -108,7 +109,7 @@ A total of 6 issues were closed in this release:
 
 ### Contributors
 
-A total of 12 people contributed to this release. Thank you to the following contributors:
+A total of 13 people contributed to this release. Thank you to the following contributors:
 
 -   A Sivasubramanian Manoj
 -   Athan Reines
@@ -122,6 +123,7 @@ A total of 12 people contributed to this release. Thank you to the following con
 -   Ujjwal Verma
 -   Vishal Gaikwad
 -   anee3
+-   naman goyal
 
 </section>
 
